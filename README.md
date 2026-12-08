@@ -1,4 +1,4 @@
-<p align="center"><img src="https://diegopn.github.io/assets/icons/favicon-boina-risograph.png" alt="Illustration of Diego Pereira do Nascimento" width="110"></p>
+<p align="center"><img src="./assets/profile-banner.jpg" alt="From real needs to useful software" width="100%"></p>
 
 <h1 align="center">Diego Pereira do Nascimento</h1>
 
