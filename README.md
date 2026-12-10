@@ -1,12 +1,21 @@
-# Diego Pereira do Nascimento
-
-**Software Engineer · Digital Products · Technical Leadership**
-
-Building software for programming education, academic writing, and document workflows. I also conduct applied research in Software Engineering.
-
-[Portfolio](https://diegopn.github.io/) ·
-[LinkedIn](https://www.linkedin.com/in/diegopn/) ·
-[ORCID](https://orcid.org/0009-0008-6487-9890)
+<table>
+  <tr>
+    <td width="64%" valign="middle">
+      <h1>Diego Pereira do Nascimento</h1>
+      <p><strong>SOFTWARE ENGINEERING · DIGITAL PRODUCTS · TECHNICAL LEADERSHIP</strong></p>
+      <h2>Software for real tasks in learning, writing, and research.</h2>
+      <p>I build and evolve digital products for programming education, academic writing, and document workflows, and coordinate the technical work behind them.</p>
+      <p>
+        <a href="https://diegopn.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-284BC7?style=for-the-badge" alt="Portfolio"></a>
+        <a href="https://www.linkedin.com/in/diegopn/"><img src="https://img.shields.io/badge/LINKEDIN-F05B65?style=for-the-badge" alt="LinkedIn"></a>
+        <a href="https://orcid.org/0009-0008-6487-9890"><img src="https://img.shields.io/badge/ORCID-A27BE0?style=for-the-badge" alt="ORCID"></a>
+      </p>
+    </td>
+    <td width="36%" valign="middle" align="right">
+      <img src="https://diegopn.github.io/assets/images/diego-pereira-curriculo-risograph-no-necklace.webp" alt="Risograph portrait of Diego Pereira do Nascimento in cobalt blue, coral, and lilac." width="300">
+    </td>
+  </tr>
+</table>
 ---
 
 Master's student at PPGI, focused on applied research and on organizing technology, open-source, and academic projects.
