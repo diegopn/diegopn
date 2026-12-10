@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="36" viewBox="0 0 91 36" role="img" aria-labelledby="title">
+  <title id="title">Lattes</title>
+  <rect width="91" height="36" rx="2" fill="#1F4F7F"/>
+  <g transform="translate(7 6) scale(.95)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 2.5h10l4 4v14a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 6 20.5z"/>
+    <path d="M16 2.5v4h4"/>
+    <circle cx="11" cy="11" r="2"/>
+    <path d="M8 17c.4-1.8 1.4-2.7 3-2.7s2.6.9 3 2.7m2-5h2m-2 3h2"/>
+  </g>
+  <text x="34" y="22.5" fill="#fff" font-family="Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">LATTES</text>
+</svg>
