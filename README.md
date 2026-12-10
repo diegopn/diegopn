@@ -72,22 +72,19 @@ I build software for academic writing, document workflows, and programming educa
 
 ## 🔬 Research
 
-I am a master's student at PPGI. I use empirical, reproducible methods to study software engineering questions, with current work on privacy discussions and documentation in open-source AI/ML projects.
+My research at PPGI uses reproducible empirical methods to examine how privacy is discussed and documented in open-source AI/ML projects.
 
 ### Privacy Legislation in Open Source AI/ML Projects on GitHub and Hugging Face
 
-An R6-based study of mentions of the GDPR, CCPA, CPRA, and Data Protection Act in GitHub issues and Hugging Face discussions. It examines privacy rights and principles, recurring concerns, and how they relate to AI/ML development stages across 24 study categories.
-
-The analysis separates issue text from comments and treats mentions as discussion, not evidence of legal compliance or violation.
+Analyzes references to the GDPR, CCPA, CPRA, and Data Protection Act across 24 study categories, examining privacy rights, concerns, and development stages. It separates issue text from comments; legal compliance assessment is outside the study’s scope.
 
 [Research website](https://diegopn.github.io/msr-oss-privacy-legislation-ai-ml-gh-hf/) · [Source code](https://github.com/diegopn/msr-oss-privacy-legislation-ai-ml-gh-hf)
 
 ### AI/ML Privacy Documentation on GitHub — GDPR
 
-An R-based study of historical privacy documentation in public AI/ML repositories, with evidence classification and statistical analysis. Versioned inputs, excerpts, data, figures, reports, and metadata support reproducibility.
+Examines historical privacy documentation in public AI/ML repositories through evidence classification and statistical analysis. Versioned materials support reproducibility.
 
 [Research website](https://diegopn.github.io/github-ai-ml-privacy-documentation-gdpr/) · [Source code](https://github.com/diegopn/github-ai-ml-privacy-documentation-gdpr)
-
 ---
 
 ## 💛 Support My Work
