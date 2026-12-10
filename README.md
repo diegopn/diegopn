@@ -51,13 +51,18 @@ I build software for academic writing, document workflows, and programming educa
 
 <h3><img src="https://raw.githubusercontent.com/diegopn/potoo-site/main/src/assets/images/language-interpreter-icon.svg" alt="Potoo interpreter logo" width="44" height="44" align="middle"> Potoo Interpreters</h3>
 
-The interpreter ecosystem comprises 23 standalone repositories. Six language options run in Potoo IDE today; 17 others remain under evaluation.
+<p><img src="https://raw.githubusercontent.com/diegopn/diegopn/develop/interpreter-map.svg" alt="Six language options currently run in Potoo IDE across four Portugol dialects, Calango, and Potigol; 17 additional options are under evaluation." width="100%"></p>
 
-**Available in Potoo IDE**
+**Portugol · 4 dialects**  
+[Portugol Studio 2.0](https://github.com/diegopn/potoo-portugol-studio-2-interpreter) · [VisuAlg](https://github.com/diegopn/potoo-portugol-visualg-interpreter) · [G-Portugol](https://github.com/diegopn/potoo-gportugol-interpreter) · [Mapler](https://github.com/diegopn/potoo-portugol-mapler-interpreter)
 
-[Portugol Studio 2.0](https://github.com/diegopn/potoo-portugol-studio-2-interpreter) · [VisuAlg](https://github.com/diegopn/potoo-portugol-visualg-interpreter) · [G-Portugol](https://github.com/diegopn/potoo-gportugol-interpreter) · [Mapler](https://github.com/diegopn/potoo-portugol-mapler-interpreter) · [Calango](https://github.com/diegopn/potoo-calango-interpreter) · [Potigol](https://github.com/diegopn/potoo-potigol-interpreter)
+**Calango · pseudolanguage**  
+[Calango interpreter](https://github.com/diegopn/potoo-calango-interpreter)
 
-[Language references and compatibility status](https://diegopn.github.io/potoo-site/manual/)
+**Potigol · programming language**  
+[Potigol interpreter](https://github.com/diegopn/potoo-potigol-interpreter)
+
+[Language references and compatibility status for the 17 options under evaluation](https://diegopn.github.io/potoo-site/manual/)
 
 
 ---
