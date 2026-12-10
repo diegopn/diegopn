@@ -1,36 +1,25 @@
-<table>
-  <tr>
-    <td width="64%" valign="middle">
-      <h1>Diego Pereira do Nascimento</h1>
-      <p><strong>SOFTWARE ENGINEERING · DIGITAL PRODUCTS · TECHNICAL LEADERSHIP</strong></p>
-      <h2>Software for real tasks in learning, writing, and research.</h2>
-      <p>I build and evolve digital products for programming education, academic writing, and document workflows, and coordinate the technical work behind them.</p>
-      <p>
-        <a href="https://diegopn.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-284BC7?style=for-the-badge" alt="Portfolio"></a>
-        <a href="https://www.linkedin.com/in/diegopn/"><img src="https://img.shields.io/badge/LINKEDIN-F05B65?style=for-the-badge" alt="LinkedIn"></a>
-        <a href="https://orcid.org/0009-0008-6487-9890"><img src="https://img.shields.io/badge/ORCID-A27BE0?style=for-the-badge" alt="ORCID"></a>
-      </p>
-    </td>
-    <td width="36%" valign="middle" align="right">
-      <img src="https://diegopn.github.io/assets/images/diego-pereira-curriculo-risograph-no-necklace.webp" alt="Risograph portrait of Diego Pereira do Nascimento in cobalt blue, coral, and lilac." width="300">
-    </td>
-  </tr>
-</table>
+<img align="right" width="270" src="https://diegopn.github.io/assets/images/diego-pereira-curriculo-risograph-no-necklace.webp" alt="Risograph portrait in coral, cobalt, and lilac.">
+
+# Diego Pereira do Nascimento
+
+**SOFTWARE ENGINEERING · DIGITAL PRODUCTS · TECHNICAL LEADERSHIP**
+
+### Software for real tasks in learning, writing, and research.
+
+I build and evolve digital products for programming education, academic writing, and document workflows, coordinating the technical work behind them.
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-284BC7?style=for-the-badge)](https://diegopn.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-F05B65?style=for-the-badge)](https://www.linkedin.com/in/diegopn/)
+[![ORCID](https://img.shields.io/badge/ORCID-A27BE0?style=for-the-badge)](https://orcid.org/0009-0008-6487-9890)
+
+<br clear="right">
+
 ---
 
-Master's student at PPGI, focused on applied research and on organizing technology, open-source, and academic projects.
-
-My current research investigates privacy documentation in open-source Artificial Intelligence and Machine Learning projects on GitHub. It combines historical data collection, document classification, statistical analysis, and reproducible publication of results.
-
-## 🎯 Current Focus
-
-| Area | Current work |
-| --- | --- |
-| Research | Completing my master's research at PPGI on privacy documentation in open-source AI/ML, with reproducible data and clear communication of findings. |
-| Software engineering | Building tools for academic writing and programming education with reproducible development practices. |
-| Leadership | Coordinating technology and research projects. |
-
 ## 🔬 Research
+
+I am a master's student at PPGI. I use empirical and reproducible methods to examine software engineering questions. My current studies explore privacy documentation and discussions in open-source AI/ML projects.
+
 
 ### Privacy Legislation in Open Source AI/ML Projects on GitHub and Hugging Face
 
