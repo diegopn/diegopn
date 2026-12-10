@@ -14,38 +14,7 @@ I build and evolve digital products for programming education, academic writing,
 
 ---
 
-## 🔬 Research
-
-I am a master's student at PPGI. I use empirical and reproducible methods to examine software engineering questions. My current studies explore privacy documentation and discussions in open-source AI/ML projects.
-
-
-### Privacy Legislation in Open Source AI/ML Projects on GitHub and Hugging Face
-
-**Study:** An R6-based program identifies mentions of the GDPR, CCPA, CPRA, and Data Protection Act in GitHub issues and Hugging Face Discussions. It records supporting evidence, selects repositories, and prepares data for analysis.
-
-**Research questions:**
-
-- Which privacy rights and principles are mentioned? The issue's initial text is analyzed separately from comments.
-- What concerns appear, and how do they map to the 24 categories in the study framework?
-- Which of nine AI/ML/LLM development stages do those concerns relate to?
-
-**Scope:** GitHub and Hugging Face appear across all three questions; broader open-source projects provide a comparison for the first two.
-
-**Interpretation:** Mentions indicate discussion, not legal compliance or violation.
-
-[Research website](https://diegopn.github.io/msr-oss-privacy-legislation-ai-ml-gh-hf/) · [Source code](https://github.com/diegopn/msr-oss-privacy-legislation-ai-ml-gh-hf)
-
----
-
-### AI/ML Privacy Documentation on GitHub — GDPR
-
-**Study:** An R-based experiment that selects a sample of public AI/ML repositories, collects historical privacy documentation, classifies evidence, performs statistical analysis, and publishes the results through Quarto and GitHub Pages.
-
-**Reproducibility:** The project preserves versioned inputs, evidence excerpts, datasets, figures, reports, and metadata to support traceability and reproducibility.
-
-[Research website](https://diegopn.github.io/github-ai-ml-privacy-documentation-gdpr/) · [Source code](https://github.com/diegopn/github-ai-ml-privacy-documentation-gdpr)
-
-## 🧰 Applications & Developer Tools
+## 🧰 Products & Developer Tools
 
 I build software for academic writing, document workflows, and programming education.
 
@@ -78,38 +47,66 @@ I build software for academic writing, document workflows, and programming educa
   </tr>
 </table>
 
-### Interpreters for Programming Languages and Pseudolanguages
 
-These interpreter projects are part of Potoo IDE and are maintained in standalone repositories. An interpreter reads and runs a program according to a language's syntax and rules.
+---
 
-**Pseudolanguages**
+## 💻 Potoo Interpreter Ecosystem
 
-[Calango](https://github.com/diegopn/potoo-calango-interpreter) · [PSeInt](https://github.com/diegopn/potoo-pseint-interpreter) · [SL](https://github.com/diegopn/potoo-sl-interpreter) · [AlgoBox](https://github.com/diegopn/potoo-algobox-interpreter) · [LSE](https://github.com/diegopn/potoo-lse-interpreter) · [Glossa](https://github.com/diegopn/potoo-glossa-interpreter) · [AP CSP Pseudocode](https://github.com/diegopn/potoo-ap-csp-pseudocode-interpreter) · [Cambridge Pseudocode](https://github.com/diegopn/potoo-cambridge-pseudocode-interpreter)
+These standalone interpreters extend Potoo IDE with pseudolanguages, Portugol dialects, and programming languages.
 
-**Portugol Dialects**
+### Pseudolanguages
 
-[G-Portugol](https://github.com/diegopn/potoo-gportugol-interpreter) · [Portugol Mapler](https://github.com/diegopn/potoo-portugol-mapler-interpreter) · [Portugol Studio 2.0](https://github.com/diegopn/potoo-portugol-studio-2-interpreter) · [VisuAlg](https://github.com/diegopn/potoo-portugol-visualg-interpreter)
+- [Calango](https://github.com/diegopn/potoo-calango-interpreter)
+- [PSeInt](https://github.com/diegopn/potoo-pseint-interpreter)
+- [SL](https://github.com/diegopn/potoo-sl-interpreter)
+- [AlgoBox](https://github.com/diegopn/potoo-algobox-interpreter)
+- [LSE](https://github.com/diegopn/potoo-lse-interpreter)
+- [Glossa](https://github.com/diegopn/potoo-glossa-interpreter)
+- [AP CSP Pseudocode](https://github.com/diegopn/potoo-ap-csp-pseudocode-interpreter)
+- [Cambridge Pseudocode](https://github.com/diegopn/potoo-cambridge-pseudocode-interpreter)
 
-**Programming Languages**
+### Portugol Dialects
 
-[Potigol](https://github.com/diegopn/potoo-potigol-interpreter) · [Linotte](https://github.com/diegopn/potoo-linotte-interpreter) · [Égua](https://github.com/diegopn/potoo-egua-interpreter) · [C0](https://github.com/diegopn/potoo-c0-interpreter) · [Logic Basic](https://github.com/diegopn/potoo-logic-basic-interpreter) · [Karel the Robot](https://github.com/diegopn/potoo-karel-interpreter) · [Kalimat](https://github.com/diegopn/potoo-kalimat-interpreter) · [Jeem](https://github.com/diegopn/potoo-jeem-interpreter) · [Kumir](https://github.com/diegopn/potoo-kumir-interpreter) · [Robot Karol](https://github.com/diegopn/potoo-robot-karol-interpreter) · [Hedy](https://github.com/diegopn/potoo-hedy-interpreter)
+- [G-Portugol](https://github.com/diegopn/potoo-gportugol-interpreter)
+- [Portugol Mapler](https://github.com/diegopn/potoo-portugol-mapler-interpreter)
+- [Portugol Studio 2.0](https://github.com/diegopn/potoo-portugol-studio-2-interpreter)
+- [VisuAlg](https://github.com/diegopn/potoo-portugol-visualg-interpreter)
 
-## ✨ Other Projects
+### Programming Languages
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Nidara</strong></p>
-      <p>A platform for searching publications, authors, and datasets across OpenAlex, Crossref, and DataCite, with filters, saved items, and BibTeX, RIS, or CSV exports.</p>
-      <a href="https://diegopn.github.io/nidara/">Website</a> · <a href="https://github.com/diegopn/nidara">Source code</a>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>Personal Portfolio</strong></p>
-      <p>Professional background, education, skills, and selected projects, highlighting work across software engineering, research, digital products, and technology leadership.</p>
-      <a href="https://diegopn.github.io/">Website</a> · <a href="https://github.com/diegopn/diegopn.github.io">Source code</a>
-    </td>
-  </tr>
-</table>
+- [Potigol](https://github.com/diegopn/potoo-potigol-interpreter)
+- [Linotte](https://github.com/diegopn/potoo-linotte-interpreter)
+- [Égua](https://github.com/diegopn/potoo-egua-interpreter)
+- [C0](https://github.com/diegopn/potoo-c0-interpreter)
+- [Logic Basic](https://github.com/diegopn/potoo-logic-basic-interpreter)
+- [Karel the Robot](https://github.com/diegopn/potoo-karel-interpreter)
+- [Kalimat](https://github.com/diegopn/potoo-kalimat-interpreter)
+- [Jeem](https://github.com/diegopn/potoo-jeem-interpreter)
+- [Kumir](https://github.com/diegopn/potoo-kumir-interpreter)
+- [Robot Karol](https://github.com/diegopn/potoo-robot-karol-interpreter)
+- [Hedy](https://github.com/diegopn/potoo-hedy-interpreter)
+
+---
+
+## 🔬 Research
+
+I am a master's student at PPGI. I use empirical, reproducible methods to study software engineering questions, with current work on privacy discussions and documentation in open-source AI/ML projects.
+
+### Privacy Legislation in Open Source AI/ML Projects on GitHub and Hugging Face
+
+An R6-based study of mentions of the GDPR, CCPA, CPRA, and Data Protection Act in GitHub issues and Hugging Face discussions. It examines privacy rights and principles, recurring concerns, and how they relate to AI/ML development stages across 24 study categories.
+
+The analysis separates issue text from comments and treats mentions as discussion, not evidence of legal compliance or violation.
+
+[Research website](https://diegopn.github.io/msr-oss-privacy-legislation-ai-ml-gh-hf/) · [Source code](https://github.com/diegopn/msr-oss-privacy-legislation-ai-ml-gh-hf)
+
+### AI/ML Privacy Documentation on GitHub — GDPR
+
+An R-based study of historical privacy documentation in public AI/ML repositories, with evidence classification and statistical analysis. Versioned inputs, excerpts, data, figures, reports, and metadata support reproducibility.
+
+[Research website](https://diegopn.github.io/github-ai-ml-privacy-documentation-gdpr/) · [Source code](https://github.com/diegopn/github-ai-ml-privacy-documentation-gdpr)
+
+---
 
 ## 💛 Support My Work
 
