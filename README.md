@@ -1,4 +1,4 @@
-<img align="right" width="270" src="https://diegopn.github.io/assets/images/diego-pereira-curriculo-risograph-no-necklace.webp" alt="Risograph portrait in coral, cobalt, and lilac.">
+<img align="right" width="270" src="https://raw.githubusercontent.com/diegopn/diegopn/develop/profile-illustration.svg" alt="Abstract risograph illustration about software, learning, and research.">
 
 # Diego Pereira do Nascimento
 
@@ -8,9 +8,7 @@
 
 I build and evolve digital products for programming education, academic writing, and document workflows, coordinating the technical work behind them.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-284BC7?style=for-the-badge)](https://diegopn.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-F05B65?style=for-the-badge)](https://www.linkedin.com/in/diegopn/)
-[![ORCID](https://img.shields.io/badge/ORCID-A27BE0?style=for-the-badge)](https://orcid.org/0009-0008-6487-9890)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-284BC7?style=for-the-badge&logo=data:image%2Fsvg%2Bxml%3Bbase64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMy41IDEyaDE3TTEyIDNjMi41IDIuNSAzLjUgNS41IDMuNSA5cy0xIDYuNS0zLjUgOWMtMi41LTIuNS0zLjUtNS41LTMuNS05UzkuNSA1LjUgMTIgM1oiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48L3N2Zz4%3D&logoColor=white)](https://diegopn.github.io/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diegopn/) [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-6487-9890) [![Lattes](https://img.shields.io/badge/LATTES-1B5EA6?style=for-the-badge&logo=data:image%2Fsvg%2Bxml%3Bbase64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTYgMi41aDhsNC41IDQuNnYxNC40aC0xM3pNMTQgMi44djQuNWg0LjJNOSAxMmg2LjVNOSAxNS41aDYuNU05IDE5aDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg%3D%3D&logoColor=white)](https://busca-cv-lattes.cnpq.br/curriculo/7591623955074344)
 
 <br clear="right">
 
