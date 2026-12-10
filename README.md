@@ -64,7 +64,7 @@ I build software for academic writing, document workflows, and programming educa
 
 ✓ Available in Potoo IDE · [Compatibility reference](https://diegopn.github.io/potoo-site/manual/)
 
-**Bold links run in Potoo IDE** · [Compatibility reference](https://diegopn.github.io/potoo-site/manual/)
+
 
 
 ---
