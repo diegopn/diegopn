@@ -1,18 +1,12 @@
-<p align="center"><img src="https://diegopn.github.io/assets/icons/favicon-boina-risograph.png" alt="Illustration of Diego Pereira do Nascimento" width="110"></p>
+# Diego Pereira do Nascimento
 
-<h1 align="center">Diego Pereira do Nascimento</h1>
+**Software Engineer · Digital Products · Technical Leadership**
 
-<p align="center"><strong>Software Engineering · Digital Products · Applied Research</strong></p>
+Building software for programming education, academic writing, and document workflows. I also conduct applied research in Software Engineering.
 
-<p align="center">Building useful software, exploring questions from practice, and sharing open-source projects.</p>
-
-<p align="center">
-  <a href="https://diegopn.github.io/"><img src="https://img.shields.io/badge/diegopn.github.io-555555?style=for-the-badge&logo=github&logoColor=white" alt="diegopn.github.io" height="40"></a>
-  <a href="https://www.linkedin.com/in/diegopn/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNCIgY3k9IjQiIHI9IjIiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMiA4aDR2MTRIMnpNOSA4aDR2MmguMWMuNy0xLjIgMi0yLjQgNC40LTIuNCA0LjcgMCA1LjYgMi42IDUuNiA2LjVWMjJoLTR2LTdjMC0xLjcgMC0zLjgtMi4zLTMuOHMtMi43IDEuOC0yLjcgMy43djdIOXoiIGZpbGw9IiNmZmYiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn" height="40"></a>
-  <a href="https://teologico.club/"><img src="https://img.shields.io/badge/-Teol%C3%B3gico-5D4B8C?style=for-the-badge&logo=bookstack&logoColor=white" alt="Teológico" height="40"></a>
-  <a href="https://orcid.org/0009-0008-6487-9890"><img src="https://img.shields.io/badge/-ORCID-3F750A?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" height="40"></a>
-</p>
-
+[Portfolio](https://diegopn.github.io/) ·
+[LinkedIn](https://www.linkedin.com/in/diegopn/) ·
+[ORCID](https://orcid.org/0009-0008-6487-9890)
 ---
 
 Master's student at PPGI, focused on applied research and on organizing technology, open-source, and academic projects.
