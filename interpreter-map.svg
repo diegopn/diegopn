@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="title description">
+  <title id="title">Potoo interpreter support map</title>
+  <desc id="description">Six language options currently run in Potoo IDE: four Portugol dialects, Calango, and Potigol. Seventeen additional options are under evaluation.</desc>
+  <defs>
+    <pattern id="riso-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#2948C7"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="798" height="418" rx="8" fill="#FBF5EB" stroke="#D8CEBF" stroke-width="2"/>
+  <path d="M676 1h115a8 8 0 0 1 8 8v65H674V9a8 8 0 0 1 2-8Z" fill="url(#riso-dots)" opacity=".24"/>
+  <circle cx="742" cy="46" r="22" fill="#F05B65" opacity=".18"/>
+  <circle cx="760" cy="28" r="14" fill="#9A70C6" opacity=".28"/>
+  <text x="42" y="48" fill="#2948C7" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="2">POTOO · INTERPRETER SUPPORT</text>
+
+  <text x="42" y="132" fill="#2948C7" font-family="system-ui, sans-serif" font-size="82" font-weight="750">06</text>
+  <text x="154" y="101" fill="#202A52" font-family="system-ui, sans-serif" font-size="18" font-weight="750" letter-spacing=".5">AVAILABLE IN THE IDE</text>
+  <text x="154" y="129" fill="#525B78" font-family="system-ui, sans-serif" font-size="16">Six language options run today</text>
+
+  <line x1="431" y1="75" x2="431" y2="143" stroke="#D8CEBF" stroke-width="2"/>
+  <text x="461" y="132" fill="#F05B65" font-family="system-ui, sans-serif" font-size="66" font-weight="750">17</text>
+  <text x="547" y="101" fill="#202A52" font-family="system-ui, sans-serif" font-size="17" font-weight="750" letter-spacing=".4">UNDER</text>
+  <text x="547" y="126" fill="#202A52" font-family="system-ui, sans-serif" font-size="17" font-weight="750" letter-spacing=".4">EVALUATION</text>
+
+  <line x1="42" y1="164" x2="758" y2="164" stroke="#C9C0B3" stroke-width="1.5"/>
+  <line x1="42" y1="248" x2="758" y2="248" stroke="#DDD5C9" stroke-width="1"/>
+  <line x1="42" y1="330" x2="758" y2="330" stroke="#DDD5C9" stroke-width="1"/>
+
+  <circle cx="61" cy="207" r="17" fill="#F05B65"/>
+  <text x="61" y="212" text-anchor="middle" fill="#202A52" font-family="system-ui, sans-serif" font-size="13" font-weight="750">01</text>
+  <text x="96" y="204" fill="#202A52" font-family="system-ui, sans-serif" font-size="22" font-weight="750" letter-spacing=".4">PORTUGOL</text>
+  <text x="294" y="204" fill="#525B78" font-family="system-ui, sans-serif" font-size="16">4 dialects</text>
+  <circle cx="650" cy="206" r="6" fill="#F05B65"/>
+  <circle cx="676" cy="206" r="6" fill="#2948C7"/>
+  <circle cx="702" cy="206" r="6" fill="#9A70C6"/>
+  <circle cx="728" cy="206" r="6" fill="#F05B65"/>
+
+  <circle cx="61" cy="289" r="17" fill="#2948C7"/>
+  <text x="61" y="294" text-anchor="middle" fill="#FBF5EB" font-family="system-ui, sans-serif" font-size="13" font-weight="750">02</text>
+  <text x="96" y="286" fill="#202A52" font-family="system-ui, sans-serif" font-size="22" font-weight="750" letter-spacing=".4">CALANGO</text>
+  <text x="294" y="286" fill="#525B78" font-family="system-ui, sans-serif" font-size="16">Pseudolanguage</text>
+  <circle cx="650" cy="288" r="6" fill="#2948C7"/>
+
+  <circle cx="61" cy="371" r="17" fill="#9A70C6"/>
+  <text x="61" y="376" text-anchor="middle" fill="#202A52" font-family="system-ui, sans-serif" font-size="13" font-weight="750">03</text>
+  <text x="96" y="368" fill="#202A52" font-family="system-ui, sans-serif" font-size="22" font-weight="750" letter-spacing=".4">POTIGOL</text>
+  <text x="294" y="368" fill="#525B78" font-family="system-ui, sans-serif" font-size="16">Programming language</text>
+  <circle cx="650" cy="370" r="6" fill="#9A70C6"/>
+  <circle cx="760" cy="402" r="1.5" fill="#F05B65" opacity=".7"/>
+  <circle cx="770" cy="402" r="1.5" fill="#F05B65" opacity=".7"/>
+  <circle cx="780" cy="402" r="1.5" fill="#F05B65" opacity=".7"/>
+</svg>
