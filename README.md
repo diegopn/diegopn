@@ -82,33 +82,49 @@ I build software for academic writing, document workflows, and programming educa
 
 These interpreter projects are part of Potoo IDE and are maintained in standalone repositories. An interpreter reads and runs a program according to a language's syntax and rules.
 
-**Pseudolanguages**
-- [Calango](https://github.com/diegopn/potoo-calango-interpreter)
-- [PSeInt](https://github.com/diegopn/potoo-pseint-interpreter)
-- [SL](https://github.com/diegopn/potoo-sl-interpreter)
-- [AlgoBox](https://github.com/diegopn/potoo-algobox-interpreter)
-- [LSE](https://github.com/diegopn/potoo-lse-interpreter)
-- [Glossa](https://github.com/diegopn/potoo-glossa-interpreter)
-- [AP CSP Pseudocode](https://github.com/diegopn/potoo-ap-csp-pseudocode-interpreter)
-- [Cambridge Pseudocode](https://github.com/diegopn/potoo-cambridge-pseudocode-interpreter)
-- Portugol dialects
-  - [G-Portugol](https://github.com/diegopn/potoo-gportugol-interpreter)
-  - [Portugol Mapler](https://github.com/diegopn/potoo-portugol-mapler-interpreter)
-  - [Portugol Studio 2.0](https://github.com/diegopn/potoo-portugol-studio-2-interpreter)
-  - [VisuAlg](https://github.com/diegopn/potoo-portugol-visualg-interpreter)
+<table width="100%">
+  <tr>
+    <td width="33.33%" valign="top">
+      <h4>Pseudolanguages</h4>
+      <ul>
+        <li><a href="https://github.com/diegopn/potoo-calango-interpreter">Calango</a></li>
+        <li><a href="https://github.com/diegopn/potoo-pseint-interpreter">PSeInt</a></li>
+        <li><a href="https://github.com/diegopn/potoo-sl-interpreter">SL</a></li>
+        <li><a href="https://github.com/diegopn/potoo-algobox-interpreter">AlgoBox</a></li>
+        <li><a href="https://github.com/diegopn/potoo-lse-interpreter">LSE</a></li>
+        <li><a href="https://github.com/diegopn/potoo-glossa-interpreter">Glossa</a></li>
+        <li><a href="https://github.com/diegopn/potoo-ap-csp-pseudocode-interpreter">AP CSP Pseudocode</a></li>
+        <li><a href="https://github.com/diegopn/potoo-cambridge-pseudocode-interpreter">Cambridge Pseudocode</a></li>
+      </ul>
+    </td>
+    <td width="33.33%" valign="top">
+      <h4>Portugol Dialects</h4>
+      <ul>
+        <li><a href="https://github.com/diegopn/potoo-gportugol-interpreter">G-Portugol</a></li>
+        <li><a href="https://github.com/diegopn/potoo-portugol-mapler-interpreter">Portugol Mapler</a></li>
+        <li><a href="https://github.com/diegopn/potoo-portugol-studio-2-interpreter">Portugol Studio 2.0</a></li>
+        <li><a href="https://github.com/diegopn/potoo-portugol-visualg-interpreter">VisuAlg</a></li>
+      </ul>
+    </td>
+    <td width="33.33%" valign="top">
+      <h4>Programming Languages</h4>
+      <ul>
+        <li><a href="https://github.com/diegopn/potoo-potigol-interpreter">Potigol</a></li>
+        <li><a href="https://github.com/diegopn/potoo-linotte-interpreter">Linotte</a></li>
+        <li><a href="https://github.com/diegopn/potoo-egua-interpreter">Égua</a></li>
+        <li><a href="https://github.com/diegopn/potoo-c0-interpreter">C0</a></li>
+        <li><a href="https://github.com/diegopn/potoo-logic-basic-interpreter">Logic Basic</a></li>
+        <li><a href="https://github.com/diegopn/potoo-karel-interpreter">Karel the Robot</a></li>
+        <li><a href="https://github.com/diegopn/potoo-kalimat-interpreter">Kalimat</a></li>
+        <li><a href="https://github.com/diegopn/potoo-jeem-interpreter">Jeem</a></li>
+        <li><a href="https://github.com/diegopn/potoo-kumir-interpreter">Kumir</a></li>
+        <li><a href="https://github.com/diegopn/potoo-robot-karol-interpreter">Robot Karol</a></li>
+        <li><a href="https://github.com/diegopn/potoo-hedy-interpreter">Hedy</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-**Programming languages**
-- [Potigol](https://github.com/diegopn/potoo-potigol-interpreter)
-- [Linotte](https://github.com/diegopn/potoo-linotte-interpreter)
-- [Égua](https://github.com/diegopn/potoo-egua-interpreter)
-- [C0](https://github.com/diegopn/potoo-c0-interpreter)
-- [Logic Basic](https://github.com/diegopn/potoo-logic-basic-interpreter)
-- [Karel the Robot](https://github.com/diegopn/potoo-karel-interpreter)
-- [Kalimat](https://github.com/diegopn/potoo-kalimat-interpreter)
-- [Jeem](https://github.com/diegopn/potoo-jeem-interpreter)
-- [Kumir](https://github.com/diegopn/potoo-kumir-interpreter)
-- [Robot Karol](https://github.com/diegopn/potoo-robot-karol-interpreter)
-- [Hedy](https://github.com/diegopn/potoo-hedy-interpreter)
 ## ✨ Other Projects
 
 <table width="100%">
