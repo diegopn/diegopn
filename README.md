@@ -51,26 +51,13 @@ I build software for academic writing, document workflows, and programming educa
 
 <h3><img src="https://raw.githubusercontent.com/diegopn/potoo-site/main/src/assets/images/language-interpreter-icon.svg" alt="Potoo interpreter logo" width="44" height="44" align="middle"> Potoo Interpreters</h3>
 
-The interpreter ecosystem has 23 standalone repositories. Six language options run in Potoo IDE today; 17 others are under evaluation.
+The interpreter ecosystem comprises 23 standalone repositories. Six language options run in Potoo IDE today; 17 others remain under evaluation.
 
 **Available in Potoo IDE**
 
 [Portugol Studio 2.0](https://github.com/diegopn/potoo-portugol-studio-2-interpreter) · [VisuAlg](https://github.com/diegopn/potoo-portugol-visualg-interpreter) · [G-Portugol](https://github.com/diegopn/potoo-gportugol-interpreter) · [Mapler](https://github.com/diegopn/potoo-portugol-mapler-interpreter) · [Calango](https://github.com/diegopn/potoo-calango-interpreter) · [Potigol](https://github.com/diegopn/potoo-potigol-interpreter)
 
-**Under evaluation**
-
-<details>
-<summary>Browse the 17 additional interpreter projects</summary>
-
-**Pseudolanguages and algorithm notations**  
-[PSeInt](https://github.com/diegopn/potoo-pseint-interpreter) · [SL](https://github.com/diegopn/potoo-sl-interpreter) · [AlgoBox](https://github.com/diegopn/potoo-algobox-interpreter) · [LSE](https://github.com/diegopn/potoo-lse-interpreter) · [Glossa](https://github.com/diegopn/potoo-glossa-interpreter) · [AP CSP Pseudocode](https://github.com/diegopn/potoo-ap-csp-pseudocode-interpreter) · [Cambridge Pseudocode](https://github.com/diegopn/potoo-cambridge-pseudocode-interpreter)
-
-**Educational programming languages and environments**  
-[Linotte](https://github.com/diegopn/potoo-linotte-interpreter) · [Égua](https://github.com/diegopn/potoo-egua-interpreter) · [C0](https://github.com/diegopn/potoo-c0-interpreter) · [Logic Basic](https://github.com/diegopn/potoo-logic-basic-interpreter) · [Karel the Robot](https://github.com/diegopn/potoo-karel-interpreter) · [Kalimat](https://github.com/diegopn/potoo-kalimat-interpreter) · [Jeem](https://github.com/diegopn/potoo-jeem-interpreter) · [Kumir](https://github.com/diegopn/potoo-kumir-interpreter) · [Robot Karol](https://github.com/diegopn/potoo-robot-karol-interpreter) · [Hedy](https://github.com/diegopn/potoo-hedy-interpreter)
-
-</details>
-
-[Language references and compatibility](https://diegopn.github.io/potoo-site/manual/) · [Potoo IDE](https://diegopn.github.io/potoo-site/)
+[Language references and compatibility status](https://diegopn.github.io/potoo-site/manual/)
 
 
 ---
