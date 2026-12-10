@@ -51,18 +51,13 @@ I build software for academic writing, document workflows, and programming educa
 
 <h3><img src="https://raw.githubusercontent.com/diegopn/potoo-site/main/src/assets/images/language-interpreter-icon.svg" alt="Potoo interpreter logo" width="44" height="44" align="middle"> Potoo Interpreters</h3>
 
-<p><img src="https://raw.githubusercontent.com/diegopn/diegopn/develop/interpreter-map.svg" alt="Six language options currently run in Potoo IDE across four Portugol dialects, Calango, and Potigol; 17 additional options are under evaluation." width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/diegopn/diegopn/develop/interpreter-map.svg" alt="Potoo IDE currently supports six language options, four Portugol dialects plus Calango and Potigol; 17 additional interpreters are under evaluation." width="100%"></p>
 
-**Portugol · 4 dialects**  
-[Portugol Studio 2.0](https://github.com/diegopn/potoo-portugol-studio-2-interpreter) · [VisuAlg](https://github.com/diegopn/potoo-portugol-visualg-interpreter) · [G-Portugol](https://github.com/diegopn/potoo-gportugol-interpreter) · [Mapler](https://github.com/diegopn/potoo-portugol-mapler-interpreter)
+**Portugol dialects · 4:** **[Portugol Studio 2.0](https://github.com/diegopn/potoo-portugol-studio-2-interpreter)** · **[VisuAlg](https://github.com/diegopn/potoo-portugol-visualg-interpreter)** · **[G-Portugol](https://github.com/diegopn/potoo-gportugol-interpreter)** · **[Mapler](https://github.com/diegopn/potoo-portugol-mapler-interpreter)**  
+**Pseudolanguages · 8:** **[Calango](https://github.com/diegopn/potoo-calango-interpreter)** · [PSeInt](https://github.com/diegopn/potoo-pseint-interpreter) · [SL](https://github.com/diegopn/potoo-sl-interpreter) · [AlgoBox](https://github.com/diegopn/potoo-algobox-interpreter) · [LSE](https://github.com/diegopn/potoo-lse-interpreter) · [Glossa](https://github.com/diegopn/potoo-glossa-interpreter) · [AP CSP Pseudocode](https://github.com/diegopn/potoo-ap-csp-pseudocode-interpreter) · [Cambridge Pseudocode](https://github.com/diegopn/potoo-cambridge-pseudocode-interpreter)  
+**Programming languages · 11:** **[Potigol](https://github.com/diegopn/potoo-potigol-interpreter)** · [Linotte](https://github.com/diegopn/potoo-linotte-interpreter) · [Égua](https://github.com/diegopn/potoo-egua-interpreter) · [C0](https://github.com/diegopn/potoo-c0-interpreter) · [Logic Basic](https://github.com/diegopn/potoo-logic-basic-interpreter) · [Karel the Robot](https://github.com/diegopn/potoo-karel-interpreter) · [Kalimat](https://github.com/diegopn/potoo-kalimat-interpreter) · [Jeem](https://github.com/diegopn/potoo-jeem-interpreter) · [Kumir](https://github.com/diegopn/potoo-kumir-interpreter) · [Robot Karol](https://github.com/diegopn/potoo-robot-karol-interpreter) · [Hedy](https://github.com/diegopn/potoo-hedy-interpreter)
 
-**Calango · pseudolanguage**  
-[Calango interpreter](https://github.com/diegopn/potoo-calango-interpreter)
-
-**Potigol · programming language**  
-[Potigol interpreter](https://github.com/diegopn/potoo-potigol-interpreter)
-
-[Language references and compatibility status for the 17 options under evaluation](https://diegopn.github.io/potoo-site/manual/)
+**Bold links are available in Potoo IDE; the others are under evaluation.** · [Language references and compatibility status for the 17 options under evaluation](https://diegopn.github.io/potoo-site/manual/)
 
 
 ---
