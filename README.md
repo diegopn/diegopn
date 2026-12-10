@@ -98,5 +98,5 @@ Examines historical privacy documentation in public AI/ML repositories through e
 Sponsorship supports the development and maintenance of Ovenbird and Bellbird, research projects in R, bug fixes, documentation, translations, and new releases.
 
 <p align="left">
-  <a href="https://github.com/sponsors/diegopn"><img src="https://img.shields.io/badge/-Become%20a%20sponsor-B82B6D?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Become a sponsor on GitHub" height="40"></a>
+  <a href="https://github.com/sponsors/diegopn"><img src="./sponsor-badge.svg" alt="Become a sponsor on GitHub" height="36"></a>
 </p>
